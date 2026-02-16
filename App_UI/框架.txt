@@ -1,0 +1,28 @@
+Project_Root/
+├── 📂 Core/                       # STM32H7 Startup & HAL Libraries
+├── 📂 Drivers/                    # Hardware Abstraction Layer (BSP)
+│   ├── 📄 www_co5300_driver.c     # AMOLED Driver (QSPI/SPI)
+│   ├── 📄 www_cst816t_driver.c    # Capacitive Touch Driver
+│   └── 📄 bsp_dma2d.c             # Chrom-ART Accelerator (Hardware Blitting)
+│
+├── 📂 Middleware/
+│   └── 📂 App_UI/                 # UI Application Layer (LVGL v8 based)
+│       │
+│       ├── 📄 app_ui.c            # [Entry] UI Main Loop, Perf Monitor (FPS Counting)
+│       ├── 📄 app_ui.h            # External API Definition
+│       ├── 📄 lv_conf.h           # [Config] Memory & DMA2D Optimization
+│       │
+│       ├── 📂 UI_Core/            # [Framework] Core Architecture
+│       │   ├── 📄 ui_manager.c        # Page Stack Manager (Push/Pop/Switch)
+│       │   ├── 📄 ui_manager.h        # Page Lifecycle Definitions
+│       │   ├── 📄 ui_model.c          # Data Center (MVVM-lite Pattern)
+│       │   ├── 📄 ui_statusbar.c      # Global Overlay (Top Bar)
+│       │   └── 📄 ui_navbar.c         # Global Navigation (Bottom Bar - Optional)
+│       │
+│       └── 📂 UI_Pages/           # [Views] Business Pages
+│           ├── 📄 page_splash.c       # [Startup] "Star Warp" V24 (Vector Math, Object Pool)
+│           ├── 📄 page_launcher.c     # [Home] "Reactor Core" V17 (Grid Layout, Intro Anim)
+│           ├── 📄 page_oscilloscope.c # [App] Scope Waveform View
+│           ├── 📄 page_settings.c     # [App] System Settings
+│           ├── 📄 page_detail.c       # [App] Generic Detail/Info Page
+│           └── 📄 page_anim_test.c    # [Test] Animation Playground
